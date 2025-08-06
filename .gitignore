@@ -1,0 +1,7 @@
+# Dependency directories
+**/node_modules
+**/bun.lockb
+**/dist
+
+# IDE files
+.vscode
